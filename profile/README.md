@@ -1,8 +1,12 @@
+![AcreetionOS](acreetionos-banner-2026-11-22.png)
+
 <img src="https://avatars.githubusercontent.com/u/246875753?v=4" width="120" style="border-radius: 50%;" alt="Natalie" align="right">
 
 # 👋 Hi! I'm Natalie!
 
 I'm a software developer and open-source community builder. Together with my **father, Darren**, we build free software for everyone with a focus on privacy, stability, and user freedom. Our flagship project is **AcreetionOS** — a user-friendly, Arch Linux–based distribution.
+
+**By Natalie Cole-Clift and Darren Clift, a father daughter team**
 
 - 🌐 Personal site: [natalie.acreetionos.org](https://natalie.acreetionos.org)
 - 🏳️‍⚧️ Transition journey: [trans.natalie.acreetionos.org](https://trans.natalie.acreetionos.org)
@@ -20,7 +24,7 @@ Find my work across these platforms:
 
 ## 🖥️ AcreetionOS
 
-[AcreetionOS](https://acreetionos.org) is a user-friendly, privacy-focused Linux distribution built on Arch Linux. It pairs the power and flexibility of Arch with a clean, welcoming desktop experience (primarily Cinnamon), so everyday users get a fast, stable, and transparent OS without the complexity or intrusion of mainstream platforms.
+AcreetionOS is Arch Linux with a safety buffer -- a beginner-friendly Cinnamon desktop where every update is tested for a week before it reaches you, X11 and XLibre stay alive, and nothing about you is ever collected.
 
 What makes AcreetionOS stand out:
 
