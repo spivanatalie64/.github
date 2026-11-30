@@ -11,6 +11,7 @@ I'm a software developer and open-source community builder. Together with my **f
 - 🌐 Personal site: [natalie.acreetionos.org](https://natalie.acreetionos.org)
 - 🏳️‍⚧️ Transition journey: [trans.natalie.acreetionos.org](https://trans.natalie.acreetionos.org)
 - 🖥️ AcreetionOS: [acreetionos.org](https://acreetionos.org)
+- 🔍 Citizen audit: [audit.nataliespiva.us](https://audit.nataliespiva.us)
 
 Find my work across these platforms:
 
@@ -19,6 +20,8 @@ Find my work across these platforms:
 - **GNOME GitLab:** [gitlab.gnome.org/sprungles](https://gitlab.gnome.org/sprungles)
 - **Arch Linux GitLab:** [gitlab.archlinux.org/sprungles](https://gitlab.archlinux.org/sprungles)
 - **Codeberg:** [codeberg.org/sprunglesontheberg](https://codeberg.org/sprunglesontheberg)
+- **YouTube:** [@sprungles](https://www.youtube.com/@sprungles)
+- **LinkedIn:** [linkedin.com/in/nataliecoleclift](https://www.linkedin.com/in/nataliecoleclift)
 
 ---
 
@@ -115,6 +118,8 @@ AcreetionOS is being built and refined across many desktop environments and form
 - [websites](https://github.com/spivanatalie64/websites)
 - [ai-ide-templates](https://github.com/spivanatalie64/ai-ide-templates)
 - [spivanatalie64.github.io](https://github.com/spivanatalie64/spivanatalie64.github.io)
+- **Postdrip** — self-hosted social posting tool; schedules and generates posts on my own server
+- **Listmonk** — self-hosted mailing-list server: [lists.acreetionos.org](https://lists.acreetionos.org)
 
 ---
 
@@ -123,8 +128,11 @@ AcreetionOS is being built and refined across many desktop environments and form
 - Personal site: [natalie.acreetionos.org](https://natalie.acreetionos.org)
 - Transition blog: [trans.natalie.acreetionos.org](https://trans.natalie.acreetionos.org)
 - AcreetionOS: [acreetionos.org](https://acreetionos.org)
+- Citizen audit: [audit.nataliespiva.us](https://audit.nataliespiva.us)
 - Self-hosted GitLab: [gitlab.acreetionos.org/natalie](https://gitlab.acreetionos.org/natalie)
 - GitLab: [gitlab.com/sprungles](https://gitlab.com/sprungles)
 - GNOME GitLab: [gitlab.gnome.org/sprungles](https://gitlab.gnome.org/sprungles)
 - Arch Linux GitLab: [gitlab.archlinux.org/sprungles](https://gitlab.archlinux.org/sprungles)
 - Codeberg: [codeberg.org/sprunglesontheberg](https://codeberg.org/sprunglesontheberg)
+- YouTube: [@sprungles](https://www.youtube.com/@sprungles)
+- LinkedIn: [linkedin.com/in/nataliecoleclift](https://www.linkedin.com/in/nataliecoleclift)
