@@ -15,7 +15,8 @@ I'm a software developer and open-source community builder. Together with my **f
 
 Find my work across these platforms:
 
-- **Self-hosted GitLab:** [gitlab.acreetionos.org/natalie](https://gitlab.acreetionos.org/natalie)
+- **GitHub:** [github.com/spivanatalie64](https://github.com/spivanatalie64)
+- **Self-hosted GitLab (archive, winding down):** [gitlab.acreetionos.org/natalie](https://gitlab.acreetionos.org/natalie)
 - **GitLab:** [gitlab.com/sprungles](https://gitlab.com/sprungles)
 - **GNOME GitLab:** [gitlab.gnome.org/sprungles](https://gitlab.gnome.org/sprungles)
 - **Arch Linux GitLab:** [gitlab.archlinux.org/sprungles](https://gitlab.archlinux.org/sprungles)
@@ -95,6 +96,7 @@ AcreetionOS is being built and refined across many desktop environments and form
 
 ## 📈 Recent Improvements
 
+- **December 2026:** All 124 repositories migrated from self-hosted GitLab to GitHub and verified -- GitHub is now AcreetionOS's home.
 - A living [Performance Optimization Plan](https://github.com/spivanatalie64/acreetionos/blob/main/PERFORMANCE_OPTIMIZATION_PLAN.md) guides ongoing speed, memory, and UX work.
 - AcreetionOS has expanded from its Cinnamon roots into many desktop environments, plus immutable and 32-bit editions.
 - Build and release tooling for ISOs has been improved and automated.
@@ -104,6 +106,8 @@ AcreetionOS is being built and refined across many desktop environments and form
 
 ## 🚀 Other Projects
 
+- [acreetion-launcher](https://github.com/spivanatalie64/acreetion-launcher) — v1.2, direct download at [launcher.nataliespiva.us](https://launcher.nataliespiva.us), also in the F-Droid repo at [fdroid.acreetionos.org](https://fdroid.acreetionos.org) -- build/signature verified, not yet device-tested
+- [acreetionious](https://github.com/spivanatalie64/acreetionious) — lightweight single-binary Invidious replacement in Go, live at [invidious.acreetionos.org](https://invidious.acreetionos.org)
 - [machbb](https://github.com/spivanatalie64/machbb) — Firefox/IceCat build tool
 - [chromiumbb](https://github.com/spivanatalie64/chromiumbb) — Chromium build tool
 - [tinyscript](https://github.com/spivanatalie64/tinyscript) — Libre JS alternative
@@ -129,7 +133,8 @@ AcreetionOS is being built and refined across many desktop environments and form
 - Transition blog: [trans.natalie.acreetionos.org](https://trans.natalie.acreetionos.org)
 - AcreetionOS: [acreetionos.org](https://acreetionos.org)
 - Citizen audit: [audit.nataliespiva.us](https://audit.nataliespiva.us)
-- Self-hosted GitLab: [gitlab.acreetionos.org/natalie](https://gitlab.acreetionos.org/natalie)
+- GitHub: [github.com/spivanatalie64](https://github.com/spivanatalie64)
+- Self-hosted GitLab (archive, winding down): [gitlab.acreetionos.org/natalie](https://gitlab.acreetionos.org/natalie)
 - GitLab: [gitlab.com/sprungles](https://gitlab.com/sprungles)
 - GNOME GitLab: [gitlab.gnome.org/sprungles](https://gitlab.gnome.org/sprungles)
 - Arch Linux GitLab: [gitlab.archlinux.org/sprungles](https://gitlab.archlinux.org/sprungles)
