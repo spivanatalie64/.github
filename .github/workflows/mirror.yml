@@ -3,14 +3,17 @@ name: Reusable Mirror
 on:
   workflow_call:
     secrets:
+      # gitlab.acreetionos.org was retired; kept optional so existing
+      # callers that still pass it don't fail. No longer used.
       GITLAB_TOKEN:
-        required: true
+        required: false
       CODEBERG_TOKEN:
         required: true
     inputs:
       repo-name:
         required: true
         type: string
+      # Unused since the GitLab retirement; kept for caller compatibility.
       gitlab-namespace:
         required: false
         type: string
@@ -27,12 +30,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Mirror to GitLab
-        env:
-          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
-        run: |
-          git remote add gitlab https://oauth2:${GITLAB_TOKEN}@gitlab.acreetionos.org/${{ inputs.gitlab-namespace }}/${{ inputs.repo-name }}.git 2>/dev/null || true
-          git push --mirror gitlab 2>&1 || echo "GitLab mirror skipped (repo may not exist there)"
       - name: Mirror to Codeberg
         env:
           CODEBERG_TOKEN: ${{ secrets.CODEBERG_TOKEN }}
